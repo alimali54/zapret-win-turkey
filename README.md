@@ -147,3 +147,7 @@ Program, arka planda çalışabilecek diğer DPI atlatma araçlarıyla (`Goodbye
 - [go-pcap2socks](https://github.com/DaniilSokolyuk/go-pcap2socks) projesinin geliştiricisi [@DaniilSokolyuk](https://github.com/DaniilSokolyuk)'a,
 - [dnscrypt-proxy](https://github.com/dnscrypt/dnscrypt-proxy) projesinin geliştiricisi [@jedisct1](https://github.com/jedisct1)'e,
 - [V2Ray + MaraDNS yöntemi](https://ntc.party/t/%D0%BE%D0%B1%D1%85%D0%BE%D0%B4-%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8-youtube-%D0%B4%D0%BB%D1%8F-%D0%BB%D1%8E%D0%B1%D1%8B%D1%85-smart-tv-%D1%81-goodbyedpi-v2ray-maradns/9415) için [@valdikss](https://github.com/valdikss)'e teşekkürler.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=alimali54/zapret-win-turkey&type=date&legend=top-left)](https://www.star-history.com/#alimali54/zapret-win-turkey&Date)
